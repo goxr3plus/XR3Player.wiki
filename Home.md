@@ -1,16 +1,43 @@
 
 # ![icon](https://cloud.githubusercontent.com/assets/20374208/26214265/6b605cae-3c04-11e7-9c14-2cd59e10dd03.png)XR3Player ( A modern JavaFX Media Player)
+### PS Java 1.8.0_141 ++ Required ! Download Java 8 here : ( https://www.java.com/en/ )
 
+[![Latest Version](https://img.shields.io/github/release/goxr3plus/XR3Player.svg?style=flat-square)](https://github.com/goxr3plus/XR3Player/releases)
 [![Join the chat at https://gitter.im/XR3Player/Lobby](https://badges.gitter.im/XR3Player/Lobby.svg)](https://gitter.im/XR3Player/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 [![GitHub contributors][contributors-image]][contributors-url]
-[![license][license-image]][license-url]
+[![HitCount](http://hits.dwyl.io/goxr3plus/xr3player.svg)](http://hits.dwyl.io/goxr3plus/xr3player)
+<!-- [![license][license-image1]][license-url] -->
+
+SourceForge
 <a href="https://sourceforge.net/projects/xr3player/files/latest/download" rel="nofollow"><img alt="Download XR3Player" src="https://img.shields.io/sourceforge/dt/xr3player.svg"></a>
-[Downloads on Github](http://www.somsubhra.com/github-release-stats/?username=goxr3plus&repository=XR3Player)
+
+Github
+[![Total Downloads](https://img.shields.io/github/downloads/goxr3plus/XR3Player/total.svg)](https://github.com/goxr3plus/XR3Player/releases)
 
 [contributors-url]: https://github.com/goxr3plus/XR3Player/graphs/contributors
 [contributors-image]: https://img.shields.io/github/contributors/goxr3plus/XR3Player.svg
 [license-url]: https://github.com/goxr3plus/XR3Player/blob/master/license.txt
-[license-image]: https://img.shields.io/github/license/tldr-pages/tldr.svg
+[license-image1]: https://github.com/goxr3plus/XR3Player/blob/master/license.txt
+[license-image2]: https://img.shields.io/github/license/tldr-pages/tldr.svg
+
+-------------------------------------------------------------------------------------
+
+## JavaFX Visualizations+Strange Music
+[![Visualizer](http://img.youtube.com/vi/pf33A4lnO_s/0.jpg)](https://www.youtube.com/watch?v=pf33A4lnO_s)
+
+## Update 86 Main Mode
+![Main Mode](https://user-images.githubusercontent.com/20374208/32140164-0d264f96-bc5f-11e7-8d52-7d29d71dec65.png)
+
+
+## Update 85 DJMode
+![DJMode](https://user-images.githubusercontent.com/20374208/32140165-0fb7a2dc-bc5f-11e7-9088-f41beb538fe4.png)
+
+## Update 85 Login Screen
+![Login Screen](https://user-images.githubusercontent.com/20374208/32140183-dba984aa-bc5f-11e7-8526-d52d08691cfc.png)
+
+# Amazing Visualizations
+[![Visualizer](http://img.youtube.com/vi/y16A6jzuaNo/0.jpg)](https://www.youtube.com/watch?v=y16A6jzuaNo)
+---------
 
 ### !Announcement! I have created an auto updater for any Java application (including XR3Player of course)
  Check it :) !-> https://github.com/goxr3plus/JavaFXApplicationAutoUpdater
@@ -32,27 +59,9 @@ XR3Player is an opensource Java/JavaFX Media Player,WebBrowser,Media File Organi
 
 #### Tutorial and Informations:
 
-Download Java 8 here : Java 1.8.0_111(8 Update 111)++ required . ( https://www.java.com/en/ )
+Download Java 8 here : Java 1.8.0_141++ required . ( https://www.java.com/en/ )
 
 How to install? ( https://www.youtube.com/watch?v=Cs8rqYloZPo )
-
-# Small video from update 62
-[![XR3Player on youtube](http://img.youtube.com/vi/kL-LnVDInYg/0.jpg)](https://www.youtube.com/watch?v=kL-LnVDInYg)
-
-
-
--------------------------------------------------------------------------------------
-
-## Image from Update 72 Internal WebBrowser
-![xr3player update 72 browser](https://cloud.githubusercontent.com/assets/20374208/26711700/f4cdab60-476a-11e7-8c54-b592332af279.png)
-
-
-## Image from Update 72 Login Screen
-![xr3player update 72 login screen](https://cloud.githubusercontent.com/assets/20374208/26711701/f8f9bf12-476a-11e7-92db-fc0513011305.png)
-
-## Image from Update 72 After User Login
-![update 72](https://cloud.githubusercontent.com/assets/20374208/26711588/0cfec94a-476a-11e7-8ba4-a990c03405f2.png)
-
 
 ------------------------------------------------------------------------------------
 
