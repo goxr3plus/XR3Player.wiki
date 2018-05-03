@@ -1,104 +1,141 @@
+# ![icon](https://cloud.githubusercontent.com/assets/20374208/26214265/6b605cae-3c04-11e7-9c14-2cd59e10dd03.png)   XR3Player 
 
-# ![icon](https://cloud.githubusercontent.com/assets/20374208/26214265/6b605cae-3c04-11e7-9c14-2cd59e10dd03.png)XR3Player ( A modern JavaFX Media Player)
-### PS Java 1.8.0_141 ++ Required ! Download Java 8 here : ( https://www.java.com/en/ )
+> Download installer for [ Windows](https://github.com/goxr3plus/XR3Player/releases/download/V3.102/XR3Player_Installer.exe) ,  Linux (not yet available )  ,  Mac (not yet available)
+
+> Visit  [website](https://goxr3plus.github.io/xr3player.io/)
 
 [![Latest Version](https://img.shields.io/github/release/goxr3plus/XR3Player.svg?style=flat-square)](https://github.com/goxr3plus/XR3Player/releases)
+[![Build Status](https://travis-ci.org/goxr3plus/XR3Player.svg?branch=master)](https://travis-ci.org/goxr3plus/XR3Player)
 [![Join the chat at https://gitter.im/XR3Player/Lobby](https://badges.gitter.im/XR3Player/Lobby.svg)](https://gitter.im/XR3Player/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![GitHub contributors][contributors-image]][contributors-url]
 [![HitCount](http://hits.dwyl.io/goxr3plus/xr3player.svg)](http://hits.dwyl.io/goxr3plus/xr3player)
-<!-- [![license][license-image1]][license-url] -->
-
-SourceForge
 <a href="https://sourceforge.net/projects/xr3player/files/latest/download" rel="nofollow"><img alt="Download XR3Player" src="https://img.shields.io/sourceforge/dt/xr3player.svg"></a>
-
-Github
 [![Total Downloads](https://img.shields.io/github/downloads/goxr3plus/XR3Player/total.svg)](https://github.com/goxr3plus/XR3Player/releases)
+[![License: LGPL v3](https://img.shields.io/badge/License-LGPL%20v3-blue.svg)](https://www.gnu.org/licenses/lgpl-3.0)
+[![GitHub issues](https://img.shields.io/github/issues/goxr3plus/XR3Player.svg)](https://github.com//goxr3plus/XR3Player/issues)
 
-[contributors-url]: https://github.com/goxr3plus/XR3Player/graphs/contributors
-[contributors-image]: https://img.shields.io/github/contributors/goxr3plus/XR3Player.svg
-[license-url]: https://github.com/goxr3plus/XR3Player/blob/master/license.txt
-[license-image1]: https://github.com/goxr3plus/XR3Player/blob/master/license.txt
-[license-image2]: https://img.shields.io/github/license/tldr-pages/tldr.svg
+### Screenshots
+
+| Login Screen | Main Mode 
+|:-:|:-:|
+| ![First](https://user-images.githubusercontent.com/20374208/38458113-cb51d73a-3aa2-11e8-83d9-34df4e9b9ee2.png) | ![Sec](https://user-images.githubusercontent.com/20374208/39456478-590c0308-4cef-11e8-9449-97839af5ecbf.png) |
+
+| DJ Mode | Web Browser 
+|:-:|:-:|
+| ![First](https://user-images.githubusercontent.com/20374208/38458114-cb7e3140-3aa2-11e8-92ff-2cbb5ae21969.png) | ![Sec](https://user-images.githubusercontent.com/20374208/39334178-4c29e042-49b6-11e8-97cf-6922ecf3da8d.png) |
+
+### Videos
+
+| V.100 | Awesome Tutorial |
+|:-:|:-:|
+| [![First](http://img.youtube.com/vi/MEBue5LhXCI/0.jpg)](https://www.youtube.com/watch?v=MEBue5LhXCI)  | [![Second](http://img.youtube.com/vi/pLug--wWoak/0.jpg)](https://www.youtube.com/watch?v=pLug--wWoak) |
 
 -------------------------------------------------------------------------------------
 
-## JavaFX Visualizations+Strange Music
-[![Visualizer](http://img.youtube.com/vi/pf33A4lnO_s/0.jpg)](https://www.youtube.com/watch?v=pf33A4lnO_s)
+## Features
+- **App**
+  - Support fully .mp3
+  - Support almost all audio formats through smart converting
+  - Chromium Web Browser
+  - Full Dropbox access
+  - Multiple User Accounts
+  - Configurable via multiple settings
+  - Advanced Tag Editor
+  - File Organizer and Explorer
+  - Multiple Libraries/Playlists support
+  - System monitor ( CPU , RAM )
+   - Audio Effects and Filters
+- _**Much more**_
+  - _XR3Player is actively developed. More features will come!_
+  - Support all audio file formats
+  - Support all video file formats
 
-## Update 86 Main Mode
-![Main Mode](https://user-images.githubusercontent.com/20374208/32140164-0d264f96-bc5f-11e7-8d52-7d29d71dec65.png)
 
-
-## Update 85 DJMode
-![DJMode](https://user-images.githubusercontent.com/20374208/32140165-0fb7a2dc-bc5f-11e7-9088-f41beb538fe4.png)
-
-## Update 85 Login Screen
-![Login Screen](https://user-images.githubusercontent.com/20374208/32140183-dba984aa-bc5f-11e7-8526-d52d08691cfc.png)
-
-# Amazing Visualizations
-[![Visualizer](http://img.youtube.com/vi/y16A6jzuaNo/0.jpg)](https://www.youtube.com/watch?v=y16A6jzuaNo)
----------
-
-### !Announcement! I have created an auto updater for any Java application (including XR3Player of course)
- Check it :) !-> https://github.com/goxr3plus/JavaFXApplicationAutoUpdater
-
-#### Description:
-XR3Player is an opensource Java/JavaFX Media Player,WebBrowser,Media File Organizer , aiming to be something more than a Media Player.
-
-   ->Download : https://sourceforge.net/projects/xr3player/
+## QUESTIONS
+<details>
+  <summary>System Requirements</summary>
+  <p>
    
-   ->Tested : Windows and Linux . I have to check if it also works on Mac etc..
-   
-#### System Requirements:
+    1) At least 4 Cores CPU > 2.0 GHZ CPU Intel or AMD 
+     
+    2) A good GPU (Graphics Processing Unit) [ It requires graphic power for visualizers ]
 
-     At least 2 Cores i5 > 2.0 GHZ CPU Intel or AMD 
+    3) At least 4GB DDR3|DDR4 Ram [ Java Programs are known to consume a little bit more RAM ;) ]
+  </p>
+</details>
 
-     A good GPU (Graphics Processing Unit) [ It requires graphic power for visualizers ]
+<details>
+  <summary>License</summary>
+  <p>
+    https://www.google.com/search?q=GNU+LGPL+3.0&oq=GNU+LGPL+3.0&aqs=chrome..69i57j0.6247j0j4&sourceid=chrome&ie=UTF-8
+  </p>
+</details>
 
-     At least 4GB DDR3|DDR4 Ram [ Java Programs are known to consume a little bit more RAM ;) ]
+# How to fork and support this project
 
-#### Tutorial and Informations:
+To build XR3Player, you will need:
 
-Download Java 8 here : Java 1.8.0_141++ required . ( https://www.java.com/en/ )
+* [JDK 9+]
+* [Maven](http://maven.apache.org/) - Version 3.5.3++ recommended
 
-How to install? ( https://www.youtube.com/watch?v=Cs8rqYloZPo )
+There is are some dependencies that are not on Maven Central ( you can find those .jars on the folder called **localLibraries**) :
 
-------------------------------------------------------------------------------------
+**JAVE** and **JAVE(for it i created a repository on github so don't worry)**
+**JAVASYSMON** and **JAVASYSMON(for it i created a repository on github so don't worry)**
 
-#License
+For them [follow this tutorial to add them to your Local Maven Repository](https://www.mkyong.com/maven/how-to-include-library-manully-into-maven-local-repository/) 
 
-   
-    <XR3Player Made from the Bro for Bros ( A Next Generation JavaFX Media Player)>
+For example (**JAVE**) [Github Repository by GOXR3PLUS](https://github.com/goxr3plus/JAVE) in my computer i do the following :
 
-    Copyright © <2015-2307>
+> mvn install:install-file -Dfile=D:\GitHub\XR3Player\localLibraries\jave-1.0.2.jar -DgroupId=it.sauronsoftware.jave -DartifactId=jave -Dversion=1.0.2 -Dpackaging=jar
 
-    This program is free software: you can redistribute it and/or modify
-    it under the terms of the GNU General Public License as published by
-    the Free Software Foundation, either version 3 of the License, or
-    (at your option) any later version.
+```XML
+<!-- JAVE -->
+<dependency>
+	<groupId>it.sauronsoftware.jave</groupId>
+	<artifactId>jave</artifactId>
+	<version>1.0.2</version>
+</dependency>
+```
 
-    This program is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-    GNU General Public License for more details.
+For example (**JAVASYSMON**) [Github Repository by GOXR3PLUS](https://github.com/goxr3plus/javasysmon) in my computer i do the following :
 
-    You should have received a copy of the GNU General Public License
-    along with this program.  If not, see <http://www.gnu.org/licenses/>.
+> mvn install:install-file -Dfile=D:\GitHub\XR3Player\localLibraries\javasysmon-0.3.6.0.jar -DgroupId=local.github.goxr3plus -DartifactId=javasysmon -Dversion=3.6.0 -Dpackaging=jar
 
-  Also(warning!):
- 
-    1)You are not allowed to sell this product to third party.
+```XML
+<!-- javasysmon -->
+<dependency>                                      
+	<groupId>local.github.goxr3plus</groupId>     
+	<artifactId>javasysmon</artifactId>           
+	<version>3.6.0</version>                      
+</dependency>                                     
+```
+---
 
-    2)You can't change license and made it like you are the owner,author etc.
+Follow the above instructions and run ``mvn clean package`` , be sure that you are compiling with Java 9
 
-    3) All redistributions of source code files must contain all copyright
-       notices that are currently in this file, and this list of conditions without
-       modification.
-   
-  Special thanks!
+## About JxBrowser
 
-    ->Images contained into this application are downloaded from < https://icons8.com >
+>XR3Player uses JxBrowser http://www.teamdev.com/jxbrowser, which is a proprietary software, owned by TeamDev Ltd. The use of JxBrowser >is governed by JxBrowser Product Licence Agreement http://www.teamdev.com/jxbrowser-licence-agreement. 
+>You may not use JxBrowser separately from XR3Player project without explicit permission of TeamDev Ltd.
 
-     END OF TERMS AND CONDITIONS
 
-     Copyright © <2015-2307>  (www.goxr3plus.co.nf) . All rights reserved.
+## Specs / Open-source libraries:
+
+
+- [**ControlsFX**](http://fxexperience.com/controlsfx/features/) UI controls and useful API for JavaFX 8.0 and beyond .
+- [**JFoenix**](http://www.jfoenix.com/)  JavaFX Material Design Library .
+- [**RichTextFX**](https://github.com/FXMisc/RichTextFX) RichTextFX provides a memory-efficient text area for JavaFX that allows the developer to style ranges of text, display custom objects in-line (no more HTMLEditor), and override the default behavior only where necessary without overriding any other part of the behavior.
+- [**FX-BorderlessScene**](https://github.com/goxr3plus/FX-BorderlessScene) Undecorated JavaFX Scene with implemented move, resize, minimise, maximise, close and Windows Aero Snap controls.
+- [**JavaSysmon**](https://github.com/goxr3plus/javasysmon) Manage OS processes and get cpu and memory stats cross-platform in Java. 
+- [**Jnativehook**](https://github.com/kwhat/jnativehook) Global keyboard and mouse listeners for Java .
+- [**Sqlite-jdbc**](https://github.com/xerial/sqlite-jdbc) SQLite JDBC Driver .
+- [**Commons-Validator**](https://commons.apache.org/proper/commons-validator/) A common issue when receiving data either electronically or from user input is verifying the integrity of the data. This work is repetitive and becomes even more complicated when different sets of validation rules need to be applied to the same set of data based on locale. Error messages may also vary by locale. This package addresses some of these issues to speed development and maintenance of validation rules.
+- [**EasyBind**](https://github.com/TomasMikula/EasyBind) EasyBind leverages lambdas to reduce boilerplate when creating custom bindings, provides a type-safe alternative to Bindings.select* methods (inspired by Anton Nashatyrev's feature request, planned for JavaFX 9) and adds monadic operations to ObservableValue.
+- [**JSoup**](https://jsoup.org/) Java library for working with real-world HTML. It provides a very convenient API for extracting and manipulating data, using the best of DOM, CSS, and jquery-like methods.
+- [**JSON-Simple**](https://github.com/cliftonlabs/json-simple) Java 7+ toolkit to quickly develop RFC 4627 JSON compatible applications
+- [**Java-Google-Speech-API**](https://github.com/goxr3plus/java-google-speech-api) J.A.R.V.I.S. Java Speech API: Just A Reliable Vocal Interpreter & Synthesizer. This is a project for the Java Speech API. The program interprets vocal inputs into text and synthesizes voices from text input. The program supports dozens of languages and even has the ability to auto-detect languages!
+- [**JAudioTagger**](http://www.jthink.net/jaudiotagger/) Jaudiotagger is the Audio Tagging library used by Jaikoz for tagging data in Audio files.
+- [**Java-Stream-Player**](https://github.com/goxr3plus/java-stream-player) Java Advanced Audio Controller Library (WAV, AU, AIFF, MP3, OGG VORBIS, FLAC, MONKEY's AUDIO and SPEEX audio formats ).
+- [**JavaFX-Web-Browser**](https://github.com/goxr3plus/JavaFX-Web-Browser) Embeddable or Standalone JavaFX Web Browser.
+- [**Mp3agic**](https://github.com/mpatric/mp3agic) A java library for reading mp3 files and reading / manipulating the ID3 tags (ID3v1 and ID3v2.2 through ID3v2.4).
+- [**JAVE**](http://www.sauronsoftware.it/projects/jave/) The JAVE (Java Audio Video Encoder) library is Java wrapper on the ffmpeg project
