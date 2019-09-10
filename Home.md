@@ -1,47 +1,97 @@
+# Attention for future contributors 
+
+Check the section **HOW TO RUN PROJECT** because it needs just 20 seconds of adding some extra VM parameters .
+
+---
+
+### Latest Version Build with JDK 10.0.2 at [21/04/2019]  , V3.128 [Download](https://goxr3plus.github.io/xr3player.io/)
+
+To install the **XR3Player**, download and double-click the **[XR3Player_Installer.exe](https://goxr3plus.github.io/xr3player.io/)**
+installer.
+
+| Video|
+|:-:|
+| [![First](https://user-images.githubusercontent.com/20374208/48313813-34fdc180-e5ca-11e8-9da7-c6148dc0cbe5.png)](https://www.youtube.com/watch?v=7Hai7cavmUY)  |
+
+
 # ![icon](https://cloud.githubusercontent.com/assets/20374208/26214265/6b605cae-3c04-11e7-9c14-2cd59e10dd03.png)   XR3Player
+Started as a media player .... it will finish as an AI ....
 
+## Platform Support ( 64 bit )
 
-> Download installer for [ Windows](https://goxr3plus.github.io/xr3player.io/) ,  Linux (not yet available )  ,  Mac (not yet available)
+| Installer | Windows x64 | MacOS x64| Linux x64 |
+| ------- | :-----: | :-: | :-----: |
+| Download | [ link ](https://goxr3plus.github.io/xr3player.io/) | X (help wanted) | X (help wanted) |
 
-> Visit  [website](https://goxr3plus.github.io/xr3player.io/)
+| Installer | Android | IOS|
+| ------- | :-----: | :-----: |
+| Download | X (planning) | X (planning) |
+
 
 
 [![Latest Version](https://img.shields.io/github/release/goxr3plus/XR3Player.svg?style=flat-square)](https://github.com/goxr3plus/XR3Player/releases)
-[![Build Status](https://travis-ci.org/goxr3plus/XR3Player.svg?branch=master)](https://travis-ci.org/goxr3plus/XR3Player)
 [![Join the chat at https://gitter.im/XR3Player/Lobby](https://badges.gitter.im/XR3Player/Lobby.svg)](https://gitter.im/XR3Player/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![HitCount](http://hits.dwyl.io/goxr3plus/xr3player.svg)](http://hits.dwyl.io/goxr3plus/xr3player)
 <a href="https://sourceforge.net/projects/xr3player/files/latest/download" rel="nofollow"><img alt="Download XR3Player" src="https://img.shields.io/sourceforge/dt/xr3player.svg"></a>
 [![Total Downloads](https://img.shields.io/github/downloads/goxr3plus/XR3Player/total.svg)](https://github.com/goxr3plus/XR3Player/releases)
 [![License: LGPL v3](https://img.shields.io/badge/License-LGPL%20v3-blue.svg)](https://www.gnu.org/licenses/lgpl-3.0)
 [![GitHub issues](https://img.shields.io/github/issues/goxr3plus/XR3Player.svg)](https://github.com//goxr3plus/XR3Player/issues)
-
-### Keep the bro alive :)
-
 <a href="https://patreon.com/preview/8adae1b75d654b2899e04a9e1111f0eb" title="Donate to this project using Patreon"><img src="https://img.shields.io/badge/patreon-donate-yellow.svg" alt="Patreon donate button" /></a>
 <a href="https://www.paypal.me/GOXR3PLUSCOMPANY" title="Donate to this project using Paypal"><img src="https://img.shields.io/badge/paypal-donate-yellow.svg" alt="PayPal donate button" /></a>
+[![HitCount](http://hits.dwyl.io/goxr3plus/xr3player.svg)](http://hits.dwyl.io/goxr3plus/xr3player)
 
-### Screenshots
-
-| Login Screen | Main Mode 
+| DJ UI | Chromium Web Browser 
 |:-:|:-:|
-| ![First](https://user-images.githubusercontent.com/20374208/39787545-8e9887cc-532e-11e8-928d-88bfed16feef.png) | ![Sec](https://user-images.githubusercontent.com/20374208/39787543-8dea1142-532e-11e8-8243-492308a77a55.png) |
+| ![First](https://user-images.githubusercontent.com/20374208/48313813-34fdc180-e5ca-11e8-9da7-c6148dc0cbe5.png) | ![Sec](https://goxr3plus.github.io/xr3player.io/img/xr3player/web_browser.jpg) |
 
-| DJ Mode | Web Browser 
+| Multiple Users | Advanced UI 
 |:-:|:-:|
-| ![First](https://user-images.githubusercontent.com/20374208/39787544-8e5cf496-532e-11e8-99dd-a994ad968b0e.png) | ![Sec](https://user-images.githubusercontent.com/20374208/39950026-51ea6a10-5587-11e8-8dd0-ac42098da6c9.png) |
-
-### Videos
-
-| V.103 | Awesome Tutorial |
-|:-:|:-:|
-| [![First](http://img.youtube.com/vi/328bsim5ltg/0.jpg)](https://www.youtube.com/watch?v=328bsim5ltg)  | [![Second](http://img.youtube.com/vi/pLug--wWoak/0.jpg)](https://www.youtube.com/watch?v=pLug--wWoak) |
+| ![First](https://goxr3plus.github.io/xr3player.io/img/xr3player/login_mode.jpg) | ![Sec](https://goxr3plus.github.io/xr3player.io/img/xr3player/main_mode.jpg) |
 
 -------------------------------------------------------------------------------------
 
+
+# HOW TO RUN PROJECT 
+
+To build XR3Player, you will need:
+
+* [JDK 12.0.2]
+* [Maven](http://maven.apache.org/) - Version 3.6.0++
+
+Open IntelliJ and fork the project (https://github.com/goxr3plus/XR3Player).
+
+![2019-08-01_18-04-22](https://user-images.githubusercontent.com/20374208/62304551-d5f91900-b486-11e9-80e9-cf802d91ee6f.gif)
+
+In order to run the project you should add the following **VM Options** ( easy using IntelliJ , Eclipse or Netbeans ) :
+
+```
+--add-exports javafx.controls/com.sun.javafx.scene.control.behavior=com.jfoenix
+--add-exports javafx.controls/com.sun.javafx.scene.control=com.jfoenix
+--add-exports javafx.base/com.sun.javafx.binding=com.jfoenix
+--add-exports javafx.graphics/com.sun.javafx.stage=com.jfoenix
+--add-exports javafx.base/com.sun.javafx.event=com.jfoenix
+--add-exports javafx.graphics/com.sun.javafx.scene=org.controlsfx.controls,
+--add-exports javafx.graphics/com.sun.javafx.scene.traversal=org.controlsfx.controls
+```
+
+Ready to go :) 
+
+## Modular
+ - **As XR3Player codebase keeps growing i decided to make it modular so it's main components are the below :**
+   - [XR3Player Core](https://github.com/goxr3plus/XR3Player) ( The main code of XR3Player )
+   - [XR3Capture](https://github.com/goxr3plus/XR3Capture) ( For capturing the computer screen )
+   - [Stream Player](https://github.com/goxr3plus/java-stream-player) ( Audio Library 100% Java )
+   -  //TODO JVisualizations ( Advanced Java Audio Visualizations Library )
+   -  //TODO  [JAmplitudeVisuals](https://github.com/goxr3plus/Java-Audio-Wave-Spectrum-API) ( Advanced Java Library for representing Audio Amplitude Visualizations ) 
+  
+  
+   
+  
+
 ## Features
 - **App**
-  - Support fully .mp3
-  - Support almost all audio formats through smart converting
+  - Support almost all audio formats through smart converting to .mp3
+  - Amazing Audio Spectrum Visualizers
+  - Audio Amplitudes Waveform
   - Chromium Web Browser
   - Full Dropbox access
   - Multiple User Accounts
@@ -50,12 +100,34 @@
   - File Organizer and Explorer
   - Multiple Libraries/Playlists support
   - System monitor ( CPU , RAM )
-   - Audio Effects and Filters
-- _**Much more**_
+  - Audio Effects and Filters
+- _**TODO**_
   - _XR3Player is actively developed. More features will come!_
-  - Support all audio file formats
-  - Support all video file formats
+  - Support all audio file formats by default
+  - Support all video file formats by default
+  - Speech Recongition 
+  - Smart AI Assistant
+  - Online Subscription website
+  - Android and IOS applications
 
+## Java Audio Tutorials and API's by GOXR3PLUS STUDIO
+ - **Spectrum Analyzers**
+   - [Java-Audio-Wave-Spectrum-API](https://github.com/goxr3plus/Java-Audio-Wave-Spectrum-API)
+    ![image](https://github.com/goxr3plus/Java-Audio-Wave-Spectrum-API/raw/master/images/Screenshot_2.jpg?raw=true)
+   - [Jave Spectrum Analyzers from Audio](https://github.com/goxr3plus/Java-Spectrum-Analyser-Tutorials)
+   - [Capture Audio from Microphone and make complex spectrum analyzers](https://github.com/goxr3plus/Java-Microphone-Audio-Spectrum-Analyzers-Tutorial)
+  
+ - **Java multiple audio formats player**
+   - [Java-stream-player](https://github.com/goxr3plus/java-stream-player)
+  
+ - **Speech Recognition/Translation/Synthenizers**
+   - [Java Speech Recognition/Translation/Synthesizer based on Google Cloud Services](https://github.com/goxr3plus/java-google-speech-api)
+   - [Java-Speech-Recognizer-Tutorial--Calculator](https://github.com/goxr3plus/Java-Speech-Recognizer-Tutorial--Calculator)
+   - [Java+MaryTTS=Java Text To Speech](https://github.com/goxr3plus/Java-Text-To-Speech-Tutorial)
+   - [Java Speech Recognition Program based on Google Cloud Services ](https://github.com/goxr3plus/Java-Google-Speech-Recognizer)
+   - [Java Google Text To Speech](https://github.com/goxr3plus/Java-Google-Text-To-Speech)
+   - [Full Google Translate Support using Java](https://github.com/goxr3plus/java-google-translator)
+   - [Professional Java Google Desktop Translator](https://github.com/goxr3plus/Java-Google-Desktop-Translator)
 
 ## QUESTIONS
 <details>
@@ -77,49 +149,6 @@
   </p>
 </details>
 
-# How to fork and support this project
-
-To build XR3Player, you will need:
-
-* [JDK 9+]
-* [Maven](http://maven.apache.org/) - Version 3.5.3++ recommended
-
-There is are some dependencies that are not on Maven Central ( you can find those .jars on the folder called **localLibraries**) :
-
-**JAVE** and **JAVE(for it i created a repository on github so don't worry)**
-**JAVASYSMON** and **JAVASYSMON(for it i created a repository on github so don't worry)**
-
-For them [follow this tutorial to add them to your Local Maven Repository](https://www.mkyong.com/maven/how-to-include-library-manully-into-maven-local-repository/) 
-
-For example (**JAVE**) [Github Repository by GOXR3PLUS](https://github.com/goxr3plus/JAVE) in my computer i do the following :
-
-> mvn install:install-file -Dfile=D:\GitHub\XR3Player\localLibraries\jave-1.0.2.jar -DgroupId=it.sauronsoftware.jave -DartifactId=jave -Dversion=1.0.2 -Dpackaging=jar
-
-```XML
-<!-- JAVE -->
-<dependency>
-	<groupId>it.sauronsoftware.jave</groupId>
-	<artifactId>jave</artifactId>
-	<version>1.0.2</version>
-</dependency>
-```
-
-For example (**JAVASYSMON**) [Github Repository by GOXR3PLUS](https://github.com/goxr3plus/javasysmon) in my computer i do the following :
-
-> mvn install:install-file -Dfile=D:\GitHub\XR3Player\localLibraries\javasysmon-0.3.6.0.jar -DgroupId=local.github.goxr3plus -DartifactId=javasysmon -Dversion=3.6.0 -Dpackaging=jar
-
-```XML
-<!-- javasysmon -->
-<dependency>                                      
-	<groupId>local.github.goxr3plus</groupId>     
-	<artifactId>javasysmon</artifactId>           
-	<version>3.6.0</version>                      
-</dependency>                                     
-```
----
-
-Follow the above instructions and run ``mvn clean package`` , be sure that you are compiling with Java 9
-
 ## About JxBrowser
 
 >XR3Player uses JxBrowser http://www.teamdev.com/jxbrowser, which is a proprietary software, owned by TeamDev Ltd. The use of JxBrowser >is governed by JxBrowser Product Licence Agreement http://www.teamdev.com/jxbrowser-licence-agreement. 
@@ -131,10 +160,10 @@ Follow the above instructions and run ``mvn clean package`` , be sure that you a
 
 - [**Ikonli Font Icons packs**](https://aalmiray.github.io/ikonli) Ikonli provides icon packs that can be used in Java applications. Currently Swing and JavaFX UI toolkits are supported.
 - [**ControlsFX**](http://fxexperience.com/controlsfx/features/) UI controls and useful API for JavaFX 8.0 and beyond .
-- [**JFoenix**](http://www.jfoenix.com/)  JavaFX Material Design Library .
+- [**JFoenix**](https://github.com/jfoenixadmin/JFoenix)  JavaFX Material Design Library .
 - [**RichTextFX**](https://github.com/FXMisc/RichTextFX) RichTextFX provides a memory-efficient text area for JavaFX that allows the developer to style ranges of text, display custom objects in-line (no more HTMLEditor), and override the default behavior only where necessary without overriding any other part of the behavior.
 - [**FX-BorderlessScene**](https://github.com/goxr3plus/FX-BorderlessScene) Undecorated JavaFX Scene with implemented move, resize, minimise, maximise, close and Windows Aero Snap controls.
-- [**JavaSysmon**](https://github.com/goxr3plus/javasysmon) Manage OS processes and get cpu and memory stats cross-platform in Java. 
+- [**JavaSysmon2**](https://github.com/goxr3plus/javasysmon2) Manage OS processes and get cpu and memory stats cross-platform in Java. 
 - [**Jnativehook**](https://github.com/kwhat/jnativehook) Global keyboard and mouse listeners for Java .
 - [**Sqlite-jdbc**](https://github.com/xerial/sqlite-jdbc) SQLite JDBC Driver .
 - [**Commons-Validator**](https://commons.apache.org/proper/commons-validator/) A common issue when receiving data either electronically or from user input is verifying the integrity of the data. This work is repetitive and becomes even more complicated when different sets of validation rules need to be applied to the same set of data based on locale. Error messages may also vary by locale. This package addresses some of these issues to speed development and maintenance of validation rules.
@@ -146,4 +175,8 @@ Follow the above instructions and run ``mvn clean package`` , be sure that you a
 - [**Java-Stream-Player**](https://github.com/goxr3plus/java-stream-player) Java Advanced Audio Controller Library (WAV, AU, AIFF, MP3, OGG VORBIS, FLAC, MONKEY's AUDIO and SPEEX audio formats ).
 - [**JavaFX-Web-Browser**](https://github.com/goxr3plus/JavaFX-Web-Browser) Embeddable or Standalone JavaFX Web Browser.
 - [**Mp3agic**](https://github.com/mpatric/mp3agic) A java library for reading mp3 files and reading / manipulating the ID3 tags (ID3v1 and ID3v2.2 through ID3v2.4).
-- [**JAVE**](http://www.sauronsoftware.it/projects/jave/) The JAVE (Java Audio Video Encoder) library is Java wrapper on the ffmpeg project
+- [**JAVE2**](https://github.com/a-schild/jave2) The JAVE (Java Audio Video Encoder) library is Java wrapper on the ffmpeg project
+
+
+[![Build Status](https://travis-ci.org/goxr3plus/XR3Player.svg?branch=master)](https://travis-ci.org/goxr3plus/XR3Player)
+
