@@ -1,34 +1,18 @@
-# Attention for future contributors 
+<p align="center" style="font-size: 40px" > XR3Player is running with Java 18 </p> 
 
-Check the section **HOW TO RUN PROJECT** because it needs just 20 seconds of adding some extra VM parameters .
-
----
-
-### Latest Version Build with JDK 10.0.2 at [21/04/2019]  , V3.128 [Download](https://goxr3plus.github.io/xr3player.io/)
-
-To install the **XR3Player**, download and double-click the **[XR3Player_Installer.exe](https://goxr3plus.github.io/xr3player.io/)**
-installer.
-
-| Video|
-|:-:|
-| [![First](https://user-images.githubusercontent.com/20374208/48313813-34fdc180-e5ca-11e8-9da7-c6148dc0cbe5.png)](https://www.youtube.com/watch?v=7Hai7cavmUY)  |
-
-
-# ![icon](https://cloud.githubusercontent.com/assets/20374208/26214265/6b605cae-3c04-11e7-9c14-2cd59e10dd03.png)   XR3Player
-Started as a media player .... it will finish as an AI ....
-
-## Platform Support ( 64 bit )
-
-| Installer | Windows x64 | MacOS x64| Linux x64 |
-| ------- | :-----: | :-: | :-----: |
-| Download | [ link ](https://goxr3plus.github.io/xr3player.io/) | X (help wanted) | X (help wanted) |
-
-| Installer | Android | IOS|
-| ------- | :-----: | :-----: |
-| Download | X (planning) | X (planning) |
-
-
-
+--- 
+<h3 align="center" > XR3Player ( <a href="https://xr3player.netlify.com/" target="_blank">Download</a>  )</h3>
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/20374208/26214265/6b605cae-3c04-11e7-9c14-2cd59e10dd03.png">
+</p>       
+<p align="center">                 
+<sup>        
+<b>The most advanced Java Media Player/Organizer you will ever find out there </b>      
+</sup>                      
+</p>                                      
+                           
+---                 
+  
 [![Latest Version](https://img.shields.io/github/release/goxr3plus/XR3Player.svg?style=flat-square)](https://github.com/goxr3plus/XR3Player/releases)
 [![Join the chat at https://gitter.im/XR3Player/Lobby](https://badges.gitter.im/XR3Player/Lobby.svg)](https://gitter.im/XR3Player/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 <a href="https://sourceforge.net/projects/xr3player/files/latest/download" rel="nofollow"><img alt="Download XR3Player" src="https://img.shields.io/sourceforge/dt/xr3player.svg"></a>
@@ -37,7 +21,20 @@ Started as a media player .... it will finish as an AI ....
 [![GitHub issues](https://img.shields.io/github/issues/goxr3plus/XR3Player.svg)](https://github.com//goxr3plus/XR3Player/issues)
 <a href="https://patreon.com/preview/8adae1b75d654b2899e04a9e1111f0eb" title="Donate to this project using Patreon"><img src="https://img.shields.io/badge/patreon-donate-yellow.svg" alt="Patreon donate button" /></a>
 <a href="https://www.paypal.me/GOXR3PLUSCOMPANY" title="Donate to this project using Paypal"><img src="https://img.shields.io/badge/paypal-donate-yellow.svg" alt="PayPal donate button" /></a>
-[![HitCount](http://hits.dwyl.io/goxr3plus/xr3player.svg)](http://hits.dwyl.io/goxr3plus/xr3player)
+
+
+| Video|
+|:-:|
+| [![First](https://user-images.githubusercontent.com/20374208/48313813-34fdc180-e5ca-11e8-9da7-c6148dc0cbe5.png)](https://www.youtube.com/watch?v=7Hai7cavmUY)  |
+
+# Attention for future contributors  
+Check the section **HOW TO RUN PROJECT** because it needs just  20 seconds of adding some extra VM parameters .
+
+## Platform Support ( 64 bit ) 
+
+| Installer | Windows x64 | MacOS x64| Linux x64 | Android | IOS|
+| ------- | :-----: | :-: | :-----: |  :-----: | :-----: |
+| Download | [ link ](https://goxr3plus.github.io/xr3player.io/) | X (help wanted) | X (help wanted) |  X (planning) | X (planning) |
 
 | DJ UI | Chromium Web Browser 
 |:-:|:-:|
@@ -52,9 +49,9 @@ Started as a media player .... it will finish as an AI ....
 
 # HOW TO RUN PROJECT 
 
-To build XR3Player, you will need:
+To build XR3Player, you will need: 
 
-* [JDK 12.0.2]
+* [JDK 18]
 * [Maven](http://maven.apache.org/) - Version 3.6.0++
 
 Open IntelliJ and fork the project (https://github.com/goxr3plus/XR3Player).
@@ -83,12 +80,10 @@ Ready to go :)
    -  //TODO JVisualizations ( Advanced Java Audio Visualizations Library )
    -  //TODO  [JAmplitudeVisuals](https://github.com/goxr3plus/Java-Audio-Wave-Spectrum-API) ( Advanced Java Library for representing Audio Amplitude Visualizations ) 
   
-  
    
-  
 
 ## Features
-- **App**
+- **Done ✔️**
   - Support almost all audio formats through smart converting to .mp3
   - Amazing Audio Spectrum Visualizers
   - Audio Amplitudes Waveform
@@ -101,7 +96,7 @@ Ready to go :)
   - Multiple Libraries/Playlists support
   - System monitor ( CPU , RAM )
   - Audio Effects and Filters
-- _**TODO**_
+- **TODO 🚧**
   - _XR3Player is actively developed. More features will come!_
   - Support all audio file formats by default
   - Support all video file formats by default
@@ -149,7 +144,7 @@ Ready to go :)
   </p>
 </details>
 
-## About JxBrowser
+## About JxBrowser  -- JX BROWSER IS BEING REMOVED
 
 >XR3Player uses JxBrowser http://www.teamdev.com/jxbrowser, which is a proprietary software, owned by TeamDev Ltd. The use of JxBrowser >is governed by JxBrowser Product Licence Agreement http://www.teamdev.com/jxbrowser-licence-agreement. 
 >You may not use JxBrowser separately from XR3Player project without explicit permission of TeamDev Ltd.
@@ -176,7 +171,7 @@ Ready to go :)
 - [**JavaFX-Web-Browser**](https://github.com/goxr3plus/JavaFX-Web-Browser) Embeddable or Standalone JavaFX Web Browser.
 - [**Mp3agic**](https://github.com/mpatric/mp3agic) A java library for reading mp3 files and reading / manipulating the ID3 tags (ID3v1 and ID3v2.2 through ID3v2.4).
 - [**JAVE2**](https://github.com/a-schild/jave2) The JAVE (Java Audio Video Encoder) library is Java wrapper on the ffmpeg project
-
+ 
 
 [![Build Status](https://travis-ci.org/goxr3plus/XR3Player.svg?branch=master)](https://travis-ci.org/goxr3plus/XR3Player)
 
